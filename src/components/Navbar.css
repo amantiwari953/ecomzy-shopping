@@ -1,0 +1,46 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  height: 75px;
+  background-color: #172337;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+
+
+nav h2 {
+  font-size: 28px;
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+nav div {
+  display: flex;
+  gap: 35px;
+}
+
+nav span {
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav span:hover {
+  color: #ffcc00;
+}
